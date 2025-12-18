@@ -1,0 +1,35 @@
+[project]
+name = "diffusionPatchHeatmap"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+dependencies = [
+    # Core ML
+    "torch>=2.0",
+    "torchvision>=0.15",
+    "accelerate",
+    "einops",
+    "numpy",
+    "scipy",
+    "sympy",
+
+    # HuggingFace
+    "huggingface-hub",
+    "safetensors",
+
+    # Visualization
+    "matplotlib",
+    "pillow",
+    "tensorboard",
+
+    # Utils
+    "tqdm",
+    "pyyaml",
+    "psutil",
+    "packaging",
+    "typing-extensions",
+
+    # Web / CLI (if you actually use them)
+    "click",
+    "typer-slim",
+]
